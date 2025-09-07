@@ -1,8 +1,8 @@
 [build]
 builder = "NIXPACKS"
-buildCommand = "cd backend && npm install"
-startCommand = "cd backend && npm run start"
 
 [deploy]
+startCommand = "npm run start"
+root = "backend"
 healthcheckPath = "/health"
 restartPolicyType = "ON_FAILURE"
